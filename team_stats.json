@@ -1,0 +1,698 @@
+{
+    "Watford": {
+        "elo": 1518.366032938255,
+        "ppg": 0.4,
+        "goals_scored": 1.2,
+        "goals_conceded": 1.8
+    },
+    "Bristol City": {
+        "elo": 1550.8579926728182,
+        "ppg": 0.2,
+        "goals_scored": 0.6,
+        "goals_conceded": 2.2
+    },
+    "Charlton Athletic": {
+        "elo": 1554.9531294404553,
+        "ppg": 1.4,
+        "goals_scored": 1.4,
+        "goals_conceded": 1.0
+    },
+    "Leicester City": {
+        "elo": 1564.6264611381714,
+        "ppg": 2.0,
+        "goals_scored": 1.0,
+        "goals_conceded": 0.8
+    },
+    "Newcastle United": {
+        "elo": 1849.5841448096448,
+        "ppg": 2.0,
+        "goals_scored": 1.6,
+        "goals_conceded": 0.8
+    },
+    "Oxford United": {
+        "elo": 1578.2406739084083,
+        "ppg": 1.6,
+        "goals_scored": 1.6,
+        "goals_conceded": 1.2
+    },
+    "Tranmere Rovers": {
+        "elo": 1307.854677533534,
+        "ppg": 2.4,
+        "goals_scored": 2.0,
+        "goals_conceded": 1.0
+    },
+    "Peterborough United": {
+        "elo": 1385.9566544919792,
+        "ppg": 0.4,
+        "goals_scored": 0.8,
+        "goals_conceded": 1.8
+    },
+    "Swindon Town": {
+        "elo": 1303.9615565578595,
+        "ppg": 0.0,
+        "goals_scored": 0.2,
+        "goals_conceded": 2.2
+    },
+    "Brentford": {
+        "elo": 1892.0176794405893,
+        "ppg": 2.2,
+        "goals_scored": 2.4,
+        "goals_conceded": 0.4
+    },
+    "Preston North End": {
+        "elo": 1527.2699429248687,
+        "ppg": 1.0,
+        "goals_scored": 1.4,
+        "goals_conceded": 1.2
+    },
+    "Port Vale": {
+        "elo": 1378.7683925170056,
+        "ppg": 2.0,
+        "goals_scored": 2.2,
+        "goals_conceded": 1.4
+    },
+    "Hartlepool United": {
+        "elo": 1284.0134680210874,
+        "ppg": 0.8,
+        "goals_scored": 0.8,
+        "goals_conceded": 1.6
+    },
+    "Leyton Orient": {
+        "elo": 1467.3728166923026,
+        "ppg": 2.4,
+        "goals_scored": 2.2,
+        "goals_conceded": 0.8
+    },
+    "Hull City": {
+        "elo": 1723.7368144053235,
+        "ppg": 2.6,
+        "goals_scored": 2.0,
+        "goals_conceded": 0.6
+    },
+    "Exeter City": {
+        "elo": 1391.81643611454,
+        "ppg": 1.6,
+        "goals_scored": 1.0,
+        "goals_conceded": 0.8
+    },
+    "Mansfield Town": {
+        "elo": 1466.8071350632226,
+        "ppg": 0.4,
+        "goals_scored": 0.2,
+        "goals_conceded": 1.0
+    },
+    "Wigan Athletic": {
+        "elo": 1451.3372637097993,
+        "ppg": 2.2,
+        "goals_scored": 1.8,
+        "goals_conceded": 1.0
+    },
+    "Burnley": {
+        "elo": 1618.01499176059,
+        "ppg": 1.0,
+        "goals_scored": 0.6,
+        "goals_conceded": 1.4
+    },
+    "Bradford City": {
+        "elo": 1523.898525158589,
+        "ppg": 1.8,
+        "goals_scored": 2.0,
+        "goals_conceded": 1.2
+    },
+    "West Bromwich Albion": {
+        "elo": 1656.9484247196929,
+        "ppg": 2.0,
+        "goals_scored": 1.4,
+        "goals_conceded": 0.6
+    },
+    "Bolton Wanderers": {
+        "elo": 1586.4297019824348,
+        "ppg": 2.4,
+        "goals_scored": 2.2,
+        "goals_conceded": 1.4
+    },
+    "Crewe Alexandra": {
+        "elo": 1344.8160810097615,
+        "ppg": 1.0,
+        "goals_scored": 2.2,
+        "goals_conceded": 2.4
+    },
+    "Carlisle United": {
+        "elo": 1273.6164832986108,
+        "ppg": 1.6,
+        "goals_scored": 2.0,
+        "goals_conceded": 1.6
+    },
+    "Chesterfield": {
+        "elo": 1429.0624683124026,
+        "ppg": 3.0,
+        "goals_scored": 2.0,
+        "goals_conceded": 0.2
+    },
+    "Colchester United": {
+        "elo": 1317.5313695852465,
+        "ppg": 1.2,
+        "goals_scored": 1.2,
+        "goals_conceded": 1.4
+    },
+    "Doncaster Rovers": {
+        "elo": 1453.7716481884659,
+        "ppg": 1.6,
+        "goals_scored": 1.6,
+        "goals_conceded": 1.4
+    },
+    "Gillingham": {
+        "elo": 1309.2101531570877,
+        "ppg": 1.4,
+        "goals_scored": 1.4,
+        "goals_conceded": 1.8
+    },
+    "Hereford United": {
+        "elo": 1318.2990480942558,
+        "ppg": 1.6,
+        "goals_scored": 1.6,
+        "goals_conceded": 1.0
+    },
+    "Rochdale": {
+        "elo": 1262.4106526686949,
+        "ppg": 1.2,
+        "goals_scored": 1.6,
+        "goals_conceded": 1.8
+    },
+    "York City": {
+        "elo": 1293.9481550003725,
+        "ppg": 1.4,
+        "goals_scored": 1.4,
+        "goals_conceded": 1.2
+    },
+    "Cardiff City": {
+        "elo": 1591.5819876738803,
+        "ppg": 1.4,
+        "goals_scored": 1.6,
+        "goals_conceded": 2.2
+    },
+    "Arsenal": {
+        "elo": 2052.451541373633,
+        "ppg": 1.4,
+        "goals_scored": 2.0,
+        "goals_conceded": 1.4
+    },
+    "Chelsea": {
+        "elo": 1863.3388712361052,
+        "ppg": 1.4,
+        "goals_scored": 2.2,
+        "goals_conceded": 2.2
+    },
+    "Crystal Palace": {
+        "elo": 1765.7289048252305,
+        "ppg": 0.8,
+        "goals_scored": 2.0,
+        "goals_conceded": 2.4
+    },
+    "Everton": {
+        "elo": 1817.3382772732596,
+        "ppg": 0.4,
+        "goals_scored": 1.0,
+        "goals_conceded": 2.2
+    },
+    "Ipswich Town": {
+        "elo": 1701.8846197680712,
+        "ppg": 0.2,
+        "goals_scored": 0.6,
+        "goals_conceded": 2.2
+    },
+    "Leeds United": {
+        "elo": 1865.4116397412758,
+        "ppg": 2.0,
+        "goals_scored": 1.8,
+        "goals_conceded": 0.8
+    },
+    "Sheffield United": {
+        "elo": 1641.954357653579,
+        "ppg": 1.4,
+        "goals_scored": 1.6,
+        "goals_conceded": 1.0
+    },
+    "Southampton": {
+        "elo": 1702.8194815674194,
+        "ppg": 1.0,
+        "goals_scored": 1.2,
+        "goals_conceded": 2.0
+    },
+    "Coventry City": {
+        "elo": 1726.880022132904,
+        "ppg": 1.2,
+        "goals_scored": 1.2,
+        "goals_conceded": 2.8
+    },
+    "Birmingham City": {
+        "elo": 1659.6127346328533,
+        "ppg": 1.4,
+        "goals_scored": 1.8,
+        "goals_conceded": 1.8
+    },
+    "Barnsley": {
+        "elo": 1387.6784135963192,
+        "ppg": 0.6,
+        "goals_scored": 0.6,
+        "goals_conceded": 1.6
+    },
+    "Nottingham Forest": {
+        "elo": 1810.7328469010301,
+        "ppg": 1.2,
+        "goals_scored": 1.2,
+        "goals_conceded": 1.4
+    },
+    "Manchester City": {
+        "elo": 2004.1429675517527,
+        "ppg": 1.4,
+        "goals_scored": 1.8,
+        "goals_conceded": 1.4
+    },
+    "Cambridge United": {
+        "elo": 1458.6694965500826,
+        "ppg": 1.2,
+        "goals_scored": 1.2,
+        "goals_conceded": 2.2
+    },
+    "Wolverhampton Wanderers": {
+        "elo": 1736.3198264526388,
+        "ppg": 2.2,
+        "goals_scored": 1.8,
+        "goals_conceded": 0.4
+    },
+    "Blackburn Rovers": {
+        "elo": 1591.308020317017,
+        "ppg": 1.4,
+        "goals_scored": 1.0,
+        "goals_conceded": 1.2
+    },
+    "Wimbledon": {
+        "elo": 1411.4336542781293,
+        "ppg": 1.4,
+        "goals_scored": 1.2,
+        "goals_conceded": 1.4
+    },
+    "Bristol Rovers": {
+        "elo": 1301.1865367150076,
+        "ppg": 0.8,
+        "goals_scored": 0.8,
+        "goals_conceded": 1.4
+    },
+    "Tottenham Hotspur": {
+        "elo": 1792.7473024771973,
+        "ppg": 1.6,
+        "goals_scored": 1.2,
+        "goals_conceded": 0.8
+    },
+    "Queens Park Rangers": {
+        "elo": 1613.6017772241453,
+        "ppg": 1.0,
+        "goals_scored": 1.0,
+        "goals_conceded": 1.2
+    },
+    "Sheffield Wednesday": {
+        "elo": 1451.8041562469357,
+        "ppg": 0.8,
+        "goals_scored": 0.8,
+        "goals_conceded": 1.8
+    },
+    "Oldham Athletic": {
+        "elo": 1301.9479560546897,
+        "ppg": 1.0,
+        "goals_scored": 1.0,
+        "goals_conceded": 1.8
+    },
+    "Liverpool": {
+        "elo": 1939.0001931883942,
+        "ppg": 1.6,
+        "goals_scored": 1.4,
+        "goals_conceded": 1.0
+    },
+    "Middlesbrough": {
+        "elo": 1710.5418579330124,
+        "ppg": 2.0,
+        "goals_scored": 1.6,
+        "goals_conceded": 1.0
+    },
+    "Manchester United": {
+        "elo": 1843.8032908427347,
+        "ppg": 0.6,
+        "goals_scored": 1.0,
+        "goals_conceded": 2.6
+    },
+    "Aston Villa": {
+        "elo": 1905.3785926269622,
+        "ppg": 1.8,
+        "goals_scored": 2.6,
+        "goals_conceded": 1.2
+    },
+    "Norwich City": {
+        "elo": 1628.6408344712104,
+        "ppg": 1.0,
+        "goals_scored": 1.4,
+        "goals_conceded": 1.4
+    },
+    "Barnet": {
+        "elo": 1426.9322083489728,
+        "ppg": 2.0,
+        "goals_scored": 1.4,
+        "goals_conceded": 0.6
+    },
+    "Darlington": {
+        "elo": 1268.2311986942198,
+        "ppg": 0.8,
+        "goals_scored": 1.0,
+        "goals_conceded": 2.4
+    },
+    "Sunderland": {
+        "elo": 1769.2159584368637,
+        "ppg": 1.0,
+        "goals_scored": 0.8,
+        "goals_conceded": 1.2
+    },
+    "West Ham United": {
+        "elo": 1725.751185791492,
+        "ppg": 1.4,
+        "goals_scored": 0.8,
+        "goals_conceded": 0.8
+    },
+    "Derby County": {
+        "elo": 1574.6885264510079,
+        "ppg": 1.6,
+        "goals_scored": 1.0,
+        "goals_conceded": 0.8
+    },
+    "Grimsby Town": {
+        "elo": 1394.6107604480183,
+        "ppg": 2.0,
+        "goals_scored": 1.8,
+        "goals_conceded": 1.0
+    },
+    "Luton Town": {
+        "elo": 1561.1721975333298,
+        "ppg": 1.6,
+        "goals_scored": 1.6,
+        "goals_conceded": 1.4
+    },
+    "Millwall": {
+        "elo": 1631.8579461150334,
+        "ppg": 1.0,
+        "goals_scored": 1.2,
+        "goals_conceded": 1.4
+    },
+    "Notts County": {
+        "elo": 1434.139321072556,
+        "ppg": 1.6,
+        "goals_scored": 1.2,
+        "goals_conceded": 0.6
+    },
+    "Portsmouth": {
+        "elo": 1605.711828971937,
+        "ppg": 1.2,
+        "goals_scored": 0.4,
+        "goals_conceded": 0.8
+    },
+    "Southend United": {
+        "elo": 1307.1256423329166,
+        "ppg": 1.6,
+        "goals_scored": 1.0,
+        "goals_conceded": 1.0
+    },
+    "Blackpool": {
+        "elo": 1430.6766944064887,
+        "ppg": 0.4,
+        "goals_scored": 0.6,
+        "goals_conceded": 1.6
+    },
+    "Brighton & Hove Albion": {
+        "elo": 1891.48728954669,
+        "ppg": 1.0,
+        "goals_scored": 0.4,
+        "goals_conceded": 0.8
+    },
+    "Fulham": {
+        "elo": 1804.3729249322166,
+        "ppg": 0.6,
+        "goals_scored": 1.0,
+        "goals_conceded": 1.6
+    },
+    "Huddersfield Town": {
+        "elo": 1554.0168591380325,
+        "ppg": 2.0,
+        "goals_scored": 1.2,
+        "goals_conceded": 0.8
+    },
+    "Plymouth Argyle": {
+        "elo": 1502.553047884919,
+        "ppg": 0.4,
+        "goals_scored": 0.6,
+        "goals_conceded": 1.8
+    },
+    "Reading": {
+        "elo": 1485.1580028138562,
+        "ppg": 1.2,
+        "goals_scored": 2.2,
+        "goals_conceded": 1.8
+    },
+    "Rotherham United": {
+        "elo": 1315.767285061366,
+        "ppg": 0.8,
+        "goals_scored": 1.2,
+        "goals_conceded": 1.4
+    },
+    "Stockport County": {
+        "elo": 1564.7200356999915,
+        "ppg": 2.0,
+        "goals_scored": 2.0,
+        "goals_conceded": 0.8
+    },
+    "Swansea City": {
+        "elo": 1641.1524119313137,
+        "ppg": 1.4,
+        "goals_scored": 2.0,
+        "goals_conceded": 1.4
+    },
+    "AFC Bournemouth": {
+        "elo": 1891.4074851055982,
+        "ppg": 1.4,
+        "goals_scored": 1.0,
+        "goals_conceded": 1.4
+    },
+    "Stoke City": {
+        "elo": 1634.1352802899094,
+        "ppg": 1.8,
+        "goals_scored": 0.8,
+        "goals_conceded": 0.8
+    },
+    "Bury": {
+        "elo": 1407.2433006195708,
+        "ppg": 1.6,
+        "goals_scored": 1.6,
+        "goals_conceded": 1.2
+    },
+    "Halifax Town": {
+        "elo": 1275.1519146388466,
+        "ppg": 0.8,
+        "goals_scored": 1.6,
+        "goals_conceded": 3.0
+    },
+    "Lincoln City": {
+        "elo": 1590.117898396476,
+        "ppg": 1.0,
+        "goals_scored": 1.2,
+        "goals_conceded": 1.8
+    },
+    "Scarborough": {
+        "elo": 1361.091402267885,
+        "ppg": 1.4,
+        "goals_scored": 1.6,
+        "goals_conceded": 1.4
+    },
+    "Shrewsbury Town": {
+        "elo": 1268.3857014584266,
+        "ppg": 0.6,
+        "goals_scored": 1.4,
+        "goals_conceded": 3.0
+    },
+    "Walsall": {
+        "elo": 1358.446229500943,
+        "ppg": 1.6,
+        "goals_scored": 1.4,
+        "goals_conceded": 0.8
+    },
+    "Wrexham": {
+        "elo": 1644.2120815146748,
+        "ppg": 1.6,
+        "goals_scored": 1.0,
+        "goals_conceded": 0.6
+    },
+    "Scunthorpe United": {
+        "elo": 1179.9332206789943,
+        "ppg": 0.4,
+        "goals_scored": 0.6,
+        "goals_conceded": 2.8
+    },
+    "Chester": {
+        "elo": 1246.6534958924146,
+        "ppg": 0.8,
+        "goals_scored": 0.8,
+        "goals_conceded": 1.6
+    },
+    "Torquay United": {
+        "elo": 1300.6555781033378,
+        "ppg": 1.8,
+        "goals_scored": 1.4,
+        "goals_conceded": 1.4
+    },
+    "Northampton Town": {
+        "elo": 1286.041233623264,
+        "ppg": 0.8,
+        "goals_scored": 0.8,
+        "goals_conceded": 1.6
+    },
+    "Wycombe Wanderers": {
+        "elo": 1493.982126122127,
+        "ppg": 1.2,
+        "goals_scored": 1.8,
+        "goals_conceded": 1.8
+    },
+    "Macclesfield Town": {
+        "elo": 1265.2572763706044,
+        "ppg": 0.2,
+        "goals_scored": 0.6,
+        "goals_conceded": 2.2
+    },
+    "Cheltenham Town": {
+        "elo": 1308.549976701791,
+        "ppg": 1.2,
+        "goals_scored": 1.6,
+        "goals_conceded": 1.8
+    },
+    "Kidderminster Harriers": {
+        "elo": 1269.5157432119966,
+        "ppg": 0.4,
+        "goals_scored": 0.8,
+        "goals_conceded": 2.6
+    },
+    "Rushden & Diamonds": {
+        "elo": 1281.3926104409034,
+        "ppg": 0.2,
+        "goals_scored": 0.8,
+        "goals_conceded": 2.4
+    },
+    "Boston United": {
+        "elo": 1303.5222565289114,
+        "ppg": 1.4,
+        "goals_scored": 1.4,
+        "goals_conceded": 1.6
+    },
+    "Yeovil Town": {
+        "elo": 1225.3772760055251,
+        "ppg": 0.6,
+        "goals_scored": 0.6,
+        "goals_conceded": 1.2
+    },
+    "Milton Keynes Dons": {
+        "elo": 1470.764870000655,
+        "ppg": 1.4,
+        "goals_scored": 1.4,
+        "goals_conceded": 0.8
+    },
+    "Accrington Stanley": {
+        "elo": 1300.448363612937,
+        "ppg": 1.0,
+        "goals_scored": 1.2,
+        "goals_conceded": 1.6
+    },
+    "Morecambe": {
+        "elo": 1222.0137370757286,
+        "ppg": 0.0,
+        "goals_scored": 0.6,
+        "goals_conceded": 2.4
+    },
+    "Dagenham and Redbridge": {
+        "elo": 1252.000737971738,
+        "ppg": 1.2,
+        "goals_scored": 1.8,
+        "goals_conceded": 1.8
+    },
+    "Aldershot Town": {
+        "elo": 1340.776783253472,
+        "ppg": 0.8,
+        "goals_scored": 0.6,
+        "goals_conceded": 1.4
+    },
+    "Burton Albion": {
+        "elo": 1425.4439410329035,
+        "ppg": 0.8,
+        "goals_scored": 1.8,
+        "goals_conceded": 2.8
+    },
+    "Stevenage": {
+        "elo": 1503.056387785916,
+        "ppg": 1.2,
+        "goals_scored": 0.4,
+        "goals_conceded": 0.4
+    },
+    "AFC Wimbledon": {
+        "elo": 1391.1194686842084,
+        "ppg": 1.4,
+        "goals_scored": 1.2,
+        "goals_conceded": 1.4
+    },
+    "Crawley Town": {
+        "elo": 1277.5199366604513,
+        "ppg": 1.2,
+        "goals_scored": 0.8,
+        "goals_conceded": 1.0
+    },
+    "Fleetwood Town": {
+        "elo": 1338.9194830779056,
+        "ppg": 2.0,
+        "goals_scored": 1.2,
+        "goals_conceded": 0.6
+    },
+    "Newport County": {
+        "elo": 1284.624519262181,
+        "ppg": 1.2,
+        "goals_scored": 2.0,
+        "goals_conceded": 1.8
+    },
+    "Forest Green Rovers": {
+        "elo": 1263.8119630955362,
+        "ppg": 1.2,
+        "goals_scored": 0.6,
+        "goals_conceded": 2.0
+    },
+    "Salford City": {
+        "elo": 1420.5644016527083,
+        "ppg": 1.0,
+        "goals_scored": 1.0,
+        "goals_conceded": 1.2
+    },
+    "Barrow": {
+        "elo": 1217.996861338079,
+        "ppg": 0.6,
+        "goals_scored": 1.4,
+        "goals_conceded": 2.6
+    },
+    "Harrogate Town": {
+        "elo": 1243.2529796333827,
+        "ppg": 1.2,
+        "goals_scored": 1.4,
+        "goals_conceded": 1.4
+    },
+    "Sutton United": {
+        "elo": 1298.2757076554276,
+        "ppg": 1.2,
+        "goals_scored": 2.4,
+        "goals_conceded": 2.4
+    },
+    "Bromley": {
+        "elo": 1405.557308501806,
+        "ppg": 1.2,
+        "goals_scored": 1.0,
+        "goals_conceded": 1.4
+    }
+}

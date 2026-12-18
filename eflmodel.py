@@ -5,10 +5,12 @@ from sklearn.metrics import accuracy_score
 import xgboost as xgb
 from sklearn.metrics import accuracy_score
 import matplotlib.pyplot as plt
+from collections import deque
+import json 
 
 
 data = pd.read_csv("League_Results.csv")
-league_data = data.iloc[143329:] # I'm taking data from when the modern efl system was created (1992 and beyond)
+league_data = data.iloc[143329:] # taking data from when the modern efl system was created (1992 and beyond)
 
 
 for col in league_data:
@@ -23,10 +25,29 @@ for element in league_data['HomeTeam']:
     elo_dict[element] = 1500
 for element in league_data['AwayTeam']:
     elo_dict[element] = 1500
+form_dict = {}
+scored_dict = {}
+conceded_dict = {}
+for team in elo_dict:
+    form_dict[team] = deque(maxlen=5)
+    scored_dict[team] = deque(maxlen=5)
+    conceded_dict[team] = deque(maxlen=5)
+
 
 league_data['HomeElo'] = 0.0
 league_data['AwayElo'] = 0.0
 league_data['EloDifference'] = 0.0
+league_data['HomeLast5APPG'] = 0.0
+league_data['AwayLast5APPG'] = 0.0
+league_data['HomeLast5Scored'] = 0.0
+league_data['AwayLast5Scored'] = 0.0
+league_data['HomeLast5Conceded'] = 0.0
+league_data['AwayLast5Conceded'] = 0.0
+#league_data['HomeLast5GoalsScored'] = 0.0
+#league_data['AwayLast5GoalsScored'] = 0.0
+#league_data['HomeLast5GoalsConceded'] = 0.0
+#league_data['AwayLast5GoalsConceded'] = 0.0
+
 
 def expected_score(home_elo, away_elo):
     x = away_elo - home_elo
@@ -41,6 +62,10 @@ for index, row in league_data.iterrows():
     league_data.at[index, 'HomeElo'] = elo_dict[home_team] #using this cause .iterrows returns a copy of the row 
     league_data.at[index, 'AwayElo'] = elo_dict[away_team]
     league_data.at[index, 'EloDifference'] = elo_dict[home_team] - elo_dict[away_team]
+    league_data.at[index, 'HomeLast5Scored'] = np.sum(form_dict[home_team])
+    league_data.at[index, 'AwayLast5Scored'] = np.sum(form_dict[away_team])
+    league_data.at[index, 'HomeLast5Conceded'] = np.sum(form_dict[home_team])
+    league_data.at[index, 'AwayLast5Conceded'] = np.sum(form_dict[away_team])
 
     home_actual = result / 2
     away_actual = 1 - home_actual
@@ -51,6 +76,20 @@ for index, row in league_data.iterrows():
     new_elo_away = elo_dict[away_team] + 20* (away_actual - away_expected)
     elo_dict[home_team] = new_elo_home
     elo_dict[away_team] = new_elo_away
+
+    if result == 2:
+        form_dict[home_team].append(3)
+        form_dict[away_team].append(0)
+    elif result == 0:
+        form_dict[home_team].append(0)
+        form_dict[away_team].append(3)
+    else:
+        form_dict[home_team].append(1)
+        form_dict[away_team].append(1)
+    scored_dict[home_team].append(row['hGoal'])
+    scored_dict[away_team].append(row['aGoal'])
+    conceded_dict[home_team].append(row['aGoal'])
+    conceded_dict[away_team].append(row['hGoal'])
 
 # print(league_data.head(1000))
 
@@ -93,6 +132,7 @@ print(predictions)
 
 
 y_pred = np.argmax(predictions, axis=1)
+
 accuracy = accuracy_score(y_test, y_pred)
 print(f"Accuracy: {accuracy:.2%}")
 
@@ -115,3 +155,21 @@ print(f"Accuracy: {accuracy:.2%}")
 
 # print("Average predicted probabilities:")
 # print(np.mean(predictions, axis=0))
+
+model.save_model("model.json")
+
+team_stats = {}
+
+for team in elo_dict:
+    team_stats[team] = {
+        'elo': elo_dict[team],
+        'ppg': float(np.mean(form_dict[team])),
+        'goals_scored': float(np.mean(scored_dict[team])),
+        'goals_conceded': float(np.mean(conceded_dict[team]))
+    }
+
+with open('team_stats.json', 'w') as f:
+    json.dump(team_stats, f, indent=4)
+
+
+
